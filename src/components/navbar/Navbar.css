@@ -1,0 +1,60 @@
+.navbar__container {
+  width: 100%;
+  background: #1a1a1a;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo-letter {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #ffffff;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 20px rgba(102, 126, 234, 0.3);
+}
+
+.logo-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  font-family:
+    'Inter',
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  transition: all 0.3s ease;
+}
+
+.logo-text:hover {
+  transform: translateY(-1px);
+  text-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.logo-dev {
+  color: #667eea;
+  font-weight: 900;
+}
+
+.translation-toggle {
+  transition: all 0.3s ease;
+  border-radius: 8px !important;
+  font-weight: 600;
+}
+
+.translation-toggle:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.translation-toggle[data-variant="filled"] {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+}
+
+

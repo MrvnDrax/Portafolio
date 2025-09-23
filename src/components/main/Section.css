@@ -1,0 +1,250 @@
+/* Section Component Styles */
+.section {
+  background-color: #1f1f1f;
+  color: white;
+  padding: 48px;
+  border-radius: 16px;
+  margin-bottom: 32px;
+  border: 1px solid #333;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.section-title {
+  margin: 0;
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 48px;
+  color: white;
+  text-align: left;
+}
+
+.section-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 10rem;
+  flex-wrap: wrap;
+  flex: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.functions-container {
+  flex: 1.2;
+  min-width: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.tech-stack-container {
+  flex: 0.8;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.function-card-title {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.function-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 24px;
+}
+
+.function-icon-container {
+  background-color: #3b82f6;
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.function-content {
+  flex: 1;
+}
+
+.function-subtitle {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: white;
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+.function-description {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #b0b0b0;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.tech-stack-title {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 40px;
+  text-align: left;
+}
+
+.tech-stack-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 150px);
+  grid-template-rows: repeat(2, 150px);
+  gap: 1.5rem;
+  max-width: 500px;
+  justify-items: center;
+  justify-content: flex-start;
+}
+
+.tech-icon-container {
+  border-radius: 32px;
+  overflow: hidden;
+  width: 150px;
+  height: 150px;
+  background-color: #ffff;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  border: 2px solid #333;
+}
+
+.tech-icon-container:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  border-color: #444;
+}
+
+.tech-icon {
+  width: 102px;
+  height: 102px;
+  object-fit: contain;
+}
+
+@media (max-width: 1024px) {
+  .section-content {
+    gap: 8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 40px 24px;
+    height: 100vh;
+  }
+
+  .section-title {
+    font-size: 32px;
+    margin-bottom: 32px;
+  }
+
+  .section-content {
+    flex-direction: column;
+    gap: 3rem;
+    align-items: center;
+  }
+
+  .functions-container,
+  .tech-stack-container {
+    min-width: 100%;
+    max-width: 600px;
+  }
+
+  .tech-stack-grid {
+    max-width: 100%;
+    grid-template-columns: repeat(3, 120px);
+    grid-template-rows: repeat(2, 120px);
+    gap: 1.2rem;
+    justify-content: center;
+  }
+
+  .tech-icon-container {
+    width: 120px;
+    height: 120px;
+    padding: 20px;
+  }
+
+  .tech-icon {
+    width: 80px;
+    height: 80px;
+  }
+
+  .function-card-title,
+  .tech-stack-title {
+    font-size: 28px;
+    margin-bottom: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 32px 20px;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  .function-item {
+    gap: 1rem;
+    margin-bottom: 20px;
+  }
+
+  .function-icon-container {
+    min-width: 52px;
+    height: 52px;
+    padding: 14px;
+  }
+
+  .function-subtitle {
+    font-size: 18px;
+  }
+
+  .function-description {
+    font-size: 14px;
+  }
+
+  .tech-icon-container {
+    width: 100px;
+    height: 100px;
+    padding: 18px;
+  }
+
+  .tech-icon {
+    width: 64px;
+    height: 64px;
+  }
+
+  .tech-stack-grid {
+    gap: 1rem;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(2, 100px);
+    justify-content: center;
+  }
+} 

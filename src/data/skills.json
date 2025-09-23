@@ -1,0 +1,89 @@
+{
+  "frontend": {
+    "title": "Front-end skills",
+    "functionsData": [
+      {
+        "icon": "ui",
+        "subtitle": "UI / UX Design",
+        "description": "Me apego a prototipos ya definidos para asegurar consistencia en la interfaz. Mi enfoque está en implementar diseños de manera precisa, optimizando la usabilidad y garantizando que la experiencia final corresponda al objetivo del proyecto."
+      },
+      {
+        "icon": "html",
+        "subtitle": "HTML, CSS, JavaScript",
+        "description": "Tengo experiencia implementando estructuras front-end con HTML, CSS y JavaScript. Me especializo en traducir prototipos en interfaces funcionales, cuidando la compatibilidad y el rendimiento en diversos navegadores."
+      },
+      {
+        "icon": "react",
+        "subtitle": "React",
+        "description": "Desarrollo interfaces en React creando componentes reutilizables y mantenibles, siguiendo buenas prácticas y asegurando escalabilidad en los proyectos."
+      }
+    ],
+    "techIcons": [
+      {
+        "src": "/icons/frIcons/html.png",
+        "tooltip": "HTML5"
+      },
+      {
+        "src": "/icons/frIcons/css.png",
+        "tooltip": "CSS3"
+      },
+      {
+        "src": "/icons/frIcons/javascript.png",
+        "tooltip": "JavaScript"
+      },
+      {
+        "src": "/icons/frIcons/react.png",
+        "tooltip": "React"
+      },
+      {
+        "src": "/icons/frIcons/vite.png",
+        "tooltip": "Vite"
+      },
+      {
+        "src": "/icons/frIcons/figma.png",
+        "tooltip": "Figma"
+      }
+    ]
+  },
+  "backend": {
+    "title": "Back-end skills",
+    "functionsData": [
+      {
+        "icon": "python",
+        "subtitle": "Python",
+        "description": "Utilizo Python para el desarrollo de scripts y automatización de tareas, así como para el análisis de datos y la creación de soluciones prácticas que optimicen procesos."
+      },
+      {
+        "icon": "database",
+        "subtitle": "PostgreSQL",
+        "description": "Manejo bases de datos relacionales con PostgreSQL, enfocándome en el diseño de esquemas, consultas eficientes y la integración con aplicaciones para asegurar un rendimiento óptimo."
+      }
+    ],
+    "techIcons": [
+      {
+        "src": "/icons/bcIcons/python.png",
+        "tooltip": "Python"
+      },
+      {
+        "src": "/icons/bcIcons/flask.png",
+        "tooltip": "Flask"
+      },
+      {
+        "src": "/icons/bcIcons/fastapi.png",
+        "tooltip": "FastAPI"
+      },
+      {
+        "src": "/icons/bcIcons/postgresql.png",
+        "tooltip": "PostgreSQL"
+      },
+      {
+        "src": "/icons/bcIcons/jupyter.png",
+        "tooltip": "Jupyter"
+      },
+      {
+        "src": "/icons/bcIcons/nodejs.png",
+        "tooltip": "Node.js"
+      }
+    ]
+  }
+}
