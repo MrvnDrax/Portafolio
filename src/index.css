@@ -37,4 +37,32 @@ body {
   -moz-osx-font-smoothing: var(--mantine-moz-font-smoothing);
 }
 
+@media (max-width: 1400px) {
+  body > * {
+    display: none !important;
+  }
+  
+
+  body::before {
+    content: "⚠️ Esta página solo está disponible en vista de escritorio. Por favor accede desde un ordenador.";
+    display: block !important;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: #f8f8f8;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+    font-weight: 600;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+}
+
 
